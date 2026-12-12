@@ -44,3 +44,23 @@ Python · TypeScript · C# · PowerShell · SQL · PySide6/Qt · WinUI/.NET · F
 ### Contact
 
 Reach me through [jehorizon.com](https://jehorizon.com/support/).
+
+## License
+
+Original profile prose is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Logos, badges, and linked third-party materials retain their respective terms.
+
+## Attribution
+
+Credit for the original profile prose.
+
+> Thomas D. Jarvis, JE Horizon LLC (https://jehorizon.com)
+
+```bibtex
+@misc{jarvis2026thronj,
+  author = {Jarvis, Thomas D.},
+  title = {Thomas Jarvis GitHub profile},
+  year = {2026},
+  url = {https://github.com/thron-j/thron-j},
+  note = {Thomas D. Jarvis, JE Horizon LLC (https://jehorizon.com)}
+}
+```

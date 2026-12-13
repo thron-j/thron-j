@@ -6,6 +6,10 @@ I build Windows apps, web platforms and local-AI systems, and I check them caref
 
 **Portfolio:** [thron-j.github.io](https://thron-j.github.io) · **Company:** [jehorizon.com](https://jehorizon.com) · **Models:** [huggingface.co/tjarvis91](https://huggingface.co/tjarvis91) · **Social platform:** [bsideme.com](https://bsideme.com)
 
+### [Pool Forge](https://jehorizon.com/poolforge/)
+
+Our flagship Windows 11 app splits one local AI model across NVIDIA cards in the same PC. In the demo, an RTX 5070 Ti and an RTX 5050 run Qwen3-32B together. Each card still has its own memory limit. [Check the hardware requirements](https://jehorizon.com/poolforge/#requirements) or [read the illustrated guide](https://jehorizon.com/help/poolforge/how-to-use/). Microsoft Store certification is pending.
+
 ### Shipped
 
 The US Microsoft Store catalog listed nine Windows apps under J.E Herizon LLC on December 13, 2026.

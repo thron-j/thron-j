@@ -8,10 +8,11 @@ I build Windows apps, web platforms and local-AI systems, and I check them caref
 
 ### Shipped
 
-Eight Windows apps are published on Microsoft Store under J.E Herizon LLC.
+The US Microsoft Store catalog listed nine Windows apps under J.E Herizon LLC on December 13, 2026.
 
 | App | What it does | Built with |
 |---|---|---|
+| [Qovaryx](https://apps.microsoft.com/detail/9PM4GV91FGFC) | ETF portfolio rebalancing and Market Heat for Windows | Python, aiohttp, Electron, SQLite |
 | [OmniHorizon AI CRM](https://apps.microsoft.com/detail/9NJSG0QJ7WCF) | Offline-first CRM: customers, inventory, quotes to invoices, phone barcode scanning | Python, SQLite, Ed25519 licensing |
 | [ContractorDesk (Line)](https://apps.microsoft.com/detail/9NZQV4GSJTJH) | Back office for trade contractors, with a hosted [web desk](https://line.jehorizon.com/) | Next.js, Postgres, Fly.io, MSIX |
 | [CutoverCheck](https://apps.microsoft.com/detail/9MWGM28H0KZC) | Read-only PC-migration check that proves copied files match by SHA-256 | C#, .NET, WinUI |
@@ -23,7 +24,7 @@ Eight Windows apps are published on Microsoft Store under J.E Herizon LLC.
 
 **Live on the web:** [jehorizon.com](https://jehorizon.com) (Cloudflare Pages and Workers) and [BsideMe](https://bsideme.com), a profile, business-page and community platform built with FastAPI, React, Postgres and Fly.io.
 
-**In development:** [Qovaryx](https://jehorizon.com/qovaryx/) is a Windows trading desk with five broker integrations (Tradier, Alpaca, Interactive Brokers, Schwab, TradeStation), a persisted risk gate and independent safety reviews. [Herizon Linux](https://jehorizon.com/herizon-linux/) is a Debian 13 desktop with a CPU-local AI controller you can switch off.
+**Development candidate:** [Herizon Linux](https://jehorizon.com/herizon-linux/) is a Debian 13 desktop with a CPU-local AI controller you can switch off.
 
 ### Bleeding Edge
 

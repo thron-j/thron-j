@@ -28,7 +28,7 @@ The US Microsoft Store catalog listed nine Windows apps under J.E Herizon LLC on
 
 **Live on the web:** [jehorizon.com](https://jehorizon.com) (Cloudflare Pages and Workers) and [BsideMe](https://bsideme.com), a profile, business-page and community platform built with FastAPI, React, Postgres and Fly.io.
 
-**Development candidate:** [Herizon Linux](https://jehorizon.com/herizon-linux/) is a Debian 13 desktop with a CPU-local AI controller you can switch off.
+**Development candidate:** [Herizon Linux](https://jehorizon.com/herizon-linux/) is a Debian 13 desktop with a CPU-local AI controller you can switch off. [Download the development ISO](https://jehorizon.com/herizon-linux/download/) or [check the release evidence](https://jehorizon.com/herizon-linux/release-notes/).
 
 ### Bleeding Edge
 

@@ -1,3 +1,18 @@
+<!-- jeh-aesthetic-v1 -->
+<div align="center">
+
+# Thomas D. Jarvis · Research Devlog & Archive Account
+
+[![Primary GitHub](https://img.shields.io/badge/Primary_Public_GitHub-github.com%2Fjarvist0254-0ea5e9?style=for-the-badge&logo=github)](https://github.com/jarvist0254)
+[![JE Horizon](https://img.shields.io/badge/JE_Horizon-jehorizon.com-0f172a?style=for-the-badge)](https://jehorizon.com)
+[![Pool Forge](https://img.shields.io/badge/Pool_Forge-Multi--GPU_Local_AI-10b981?style=for-the-badge)](https://jehorizon.com/poolforge/)
+[![Hugging Face](https://img.shields.io/badge/Models-huggingface.co%2Ftjarvis91-f59e0b?style=for-the-badge)](https://huggingface.co/tjarvis91)
+[![Discord](https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/PtuHZDv5ju)
+
+</div>
+
+---
+
 ## Thomas Jarvis
 
 I build Windows apps, web platforms and local-AI systems, and I check them carefully before they ship. I'm the founder of **[JE Horizon](https://jehorizon.com)** (J.E Herizon LLC), hold CompTIA Security+, Network+ and A+, and served in the U.S. Army National Guard.

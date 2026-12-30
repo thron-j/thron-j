@@ -4,7 +4,7 @@ I build Windows apps, web platforms and local-AI systems, and I check them caref
 
 **Community:** [Join the JE Horizon Discord][je-horizon-discord] for questions, benchmarks, and early access.
 
-**Portfolio:** [thron-j.github.io](https://thron-j.github.io) · **Company:** [jehorizon.com](https://jehorizon.com) · **Models:** [huggingface.co/tjarvis91](https://huggingface.co/tjarvis91) · **Social platform:** [bsideme.com](https://bsideme.com)
+**Main account, products and open source:** [github.com/jarvist0254](https://github.com/jarvist0254) · **Portfolio:** [jarvist0254.github.io](https://jarvist0254.github.io) · **Company:** [jehorizon.com](https://jehorizon.com) · **Models:** [huggingface.co/tjarvis91](https://huggingface.co/tjarvis91) · **Social platform:** [bsideme.com](https://bsideme.com)
 
 ### [Pool Forge](https://jehorizon.com/poolforge/)
 
@@ -28,21 +28,21 @@ The US Microsoft Store catalog listed nine Windows apps under J.E Herizon LLC on
 
 **Live on the web:** [jehorizon.com](https://jehorizon.com) (Cloudflare Pages and Workers) and [BsideMe](https://bsideme.com), a profile, business-page and community platform built with FastAPI, React, Postgres and Fly.io.
 
-**Development candidate:** [Herizon Linux](https://jehorizon.com/herizon-linux/) is a Debian 13 desktop with a CPU-local AI controller you can switch off. [Download the development ISO](https://jehorizon.com/herizon-linux/download/) or [check the release evidence](https://jehorizon.com/herizon-linux/release-notes/).
+**Open source:** [Herizon Linux](https://jehorizon.com/herizon-linux/) is a Debian 13 desktop with a CPU-local AI controller you can switch off. [Download RC3](https://jehorizon.com/herizon-linux/download/), [read the release notes](https://jehorizon.com/herizon-linux/release-notes/) or [browse the source](https://github.com/jarvist0254/herizon-linux).
 
 ### Bleeding Edge
 
 My research lab for local, sovereign AI: models that run on hardware you own, with results reported as measured.
 
-- **Crystallization.** This is my training-data technique. It condenses repeated patterns into a few weighted "crystal" rows that the model learns first, before the noisy replay data, and keeps them only if a held-out evaluation gate passes. The first shard compressed its source 24.3× into 4,602 rows.
+- **Crystallization.** This is my training-data technique. It condenses repeated patterns into a few weighted "crystal" rows that the model learns first, before the noisy replay data, and keeps them only if a held-out evaluation gate passes. The first shard compressed its source 24.3× into 4,602 rows. [First published here on 19 May 2026](https://github.com/thron-j/qovaryx-ai-research/blob/3fdbe7137db30287fb09c1ba99d9c9247f70adcf/research/legacy_brain_crystallization.md); the [current paper](https://jehorizon.com/research/legacy-brain-crystallization/) has the method and measurements.
 - **[Compact models](https://huggingface.co/tjarvis91).** Base models from 50M to 3B parameters on a custom decoder and tokenizer, plus ten 50M task specialists.
 - **Replay harness.** Paired historical replay with preregistered, hash-sealed hypotheses. It reports negative results plainly: nothing tested cleared the bar for real money.
 - **Engineering factory.** Separate AI lanes handle spec, implementation, independent review and escalation. No lane reviews its own work.
 - **Research devlog:** [qovaryx-ai-research](https://github.com/thron-j/qovaryx-ai-research)
 
-### Open source
+### Where the code lives
 
-[haven-blue-suite](https://github.com/thron-j/haven-blue-suite) (defensive platform prototype) · [omega-agent](https://github.com/thron-j/omega-agent) (endpoint agent prototype) · [purple-suite-recon](https://github.com/thron-j/purple-suite-recon) (recon for authorized testing) · [rtx-vision-pipeline](https://github.com/thron-j/rtx-vision-pipeline) (GPU image enhancement) · [autonomous-ai-team](https://github.com/thron-j/autonomous-ai-team) (early multi-agent prototype)
+This account keeps the public [research devlog](https://github.com/thron-j/qovaryx-ai-research); most other work here is private. Open-source projects and product documentation are on [github.com/jarvist0254](https://github.com/jarvist0254): [herizon-linux](https://github.com/jarvist0254/herizon-linux), [research](https://github.com/jarvist0254/research) and [the-harness](https://github.com/jarvist0254/the-harness).
 
 ### Stack
 
